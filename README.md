@@ -1,6 +1,6 @@
 # xtermium for Scoop
 
-A [Scoop](https://scoop.sh) bucket for [xtermium](https://xtermium.com), the terminal with a session manager.
+A [Scoop](https://scoop.sh) bucket for [xtermium](https://xtermium.com), the terminal and session manager for humans and agents.
 
 ```powershell
 scoop bucket add xtermium https://github.com/xtermium/scoop
