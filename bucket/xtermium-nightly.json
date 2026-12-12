@@ -1,5 +1,5 @@
 {
-    "version": "20261210.161724",
+    "version": "20261212.162622",
     "description": "xtermium's nightly build: main as it stands, before a release carries it. Terminal and session manager for humans and agents.",
     "homepage": "https://xtermium.com",
     "license": "Apache-2.0",
@@ -13,7 +13,7 @@
         "64bit": {
             "url": "https://github.com/xtermium/xtermium/releases/download/nightly/xtermium_nightly_x64_en-US.msi",
             "extract_dir": "PFiles\\xtermium",
-            "hash": "2138be99ef1b7c55de6b500e206279c5099e8fb70bdc07a8ddbfdd1eefe6b9a9"
+            "hash": "ba0fd4b4418be9e7d5a4601a0a2af4b95c9f817ae1edc2ba20b7c40d4fef3ae3"
         }
     },
     "env_add_path": ".",
